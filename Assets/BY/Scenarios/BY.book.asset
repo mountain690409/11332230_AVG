@@ -36,8 +36,16 @@ MonoBehaviour:
     - rowIndex: 1
       debugIndex: 1
       strings:
-      - 
-      - 
+      - Bg
+      - "\u80CC\u666F_\u6559\u5BA4"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - Character
+      - "\u9280\u9AEE_\u751F\u6C23"
       - 
       - 
       - 
@@ -48,11 +56,18 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 2
-      debugIndex: 2
+    - rowIndex: 3
+      debugIndex: 3
       strings:
-      - 
-      - 
+      - CharacterOff
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 4
+      debugIndex: 4
+      strings:
+      - Character
+      - "\u9280\u9AEE_\u751F\u6C23"
       - 
       - 
       - 
@@ -63,8 +78,38 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 3
-      debugIndex: 3
+    - rowIndex: 5
+      debugIndex: 5
+      strings:
+      - BgOff
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 6
+      debugIndex: 6
+      strings:
+      - Bg
+      - "\u80CC\u666F_\u64CD\u5834"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 7
+      debugIndex: 7
+      strings:
+      - Character
+      - "\u9280\u9AEE_\u958B\u5FC3"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u7B97\u4E86\u660E\u5929\u518D\u8AAA\u5427"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 8
+      debugIndex: 8
       strings:
       - EndScenario
       isEmpty: 0
@@ -72,7 +117,7 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/BY/Scenarios/BY.xls:Start
     type: 1
-    textLength: 97
+    textLength: 177
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: f4dc48faac047444faaa1c59db51d450, type: 3}
     entityIndexTbl: 
@@ -106,9 +151,69 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - "\u9280\u9AEE_\u751F\u6C23"
+      - "\u53EF\u6674"
+      - "\u751F\u6C23"
+      - 
+      - 
+      - 
+      - 
+      - .5
+      - "\u9280\u9AEE_\u751F\u6C23.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - "\u9280\u9AEE_\u958B\u5FC3"
+      - "\u53EF\u6674"
+      - "\u958B\u5FC3"
+      - 
+      - 
+      - 
+      - 
+      - .5
+      - "\u9280\u9AEE_\u958B\u5FC3.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - "\u9ED1\u9AEE_\u751F\u6C23"
+      - "\u71D5\u73CD"
+      - "\u751F\u6C23"
+      - 
+      - 
+      - 
+      - 
+      - .5
+      - "\u9ED1\u9AEE_\u751F\u6C23.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 4
+      debugIndex: 4
+      strings:
+      - "\u9ED1\u9AEE_\u958B\u5FC3"
+      - "\u71D5\u73CD"
+      - "\u958B\u5FC3"
+      - 
+      - 
+      - 
+      - 
+      - .5
+      - "\u9ED1\u9AEE_\u958B\u5FC3.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/BY/Scenarios/BY.xls:Character
     type: 1
-    textLength: 166
+    textLength: 246
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: f4dc48faac047444faaa1c59db51d450, type: 3}
   - rows:
@@ -134,9 +239,39 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - "\u80CC\u666F_\u64CD\u5834"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 1
+      - 
+      - "\u80CC\u666F_\u64CD\u5834.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - "\u80CC\u666F_\u6559\u5BA4"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 1
+      - 
+      - "\u80CC\u666F_\u6559\u5BA4.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/BY/Scenarios/BY.xls:Texture
     type: 1
-    textLength: 112
+    textLength: 146
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: f4dc48faac047444faaa1c59db51d450, type: 3}
   - rows:
@@ -478,8 +613,16 @@ MonoBehaviour:
     - rowIndex: 1
       debugIndex: 1
       strings:
-      - 
-      - 
+      - Bg
+      - "\u80CC\u666F_\u6559\u5BA4"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - Character
+      - "\u9280\u9AEE_\u751F\u6C23"
       - 
       - 
       - 
@@ -490,11 +633,18 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 2
-      debugIndex: 2
+    - rowIndex: 3
+      debugIndex: 3
       strings:
-      - 
-      - 
+      - CharacterOff
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 4
+      debugIndex: 4
+      strings:
+      - Character
+      - "\u9280\u9AEE_\u751F\u6C23"
       - 
       - 
       - 
@@ -505,8 +655,38 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 3
-      debugIndex: 3
+    - rowIndex: 5
+      debugIndex: 5
+      strings:
+      - BgOff
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 6
+      debugIndex: 6
+      strings:
+      - Bg
+      - "\u80CC\u666F_\u64CD\u5834"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 7
+      debugIndex: 7
+      strings:
+      - Character
+      - "\u9280\u9AEE_\u958B\u5FC3"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u7B97\u4E86\u660E\u5929\u518D\u8AAA\u5427"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 8
+      debugIndex: 8
       strings:
       - EndScenario
       isEmpty: 0
@@ -514,6 +694,6 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/BY/Scenarios/BY.xls:Start
     type: 1
-    textLength: 97
+    textLength: 177
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: f4dc48faac047444faaa1c59db51d450, type: 3}
