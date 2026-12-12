@@ -47,7 +47,7 @@ MonoBehaviour:
     - rowIndex: 1
       debugIndex: 1
       strings:
-      - "\u9280\u9AEE_\u751F\u6C23"
+      - "\u9280\u9AEE\u751F\u6C23"
       - "\u53EF\u6674"
       - "\u751F\u6C23"
       - 
@@ -55,14 +55,14 @@ MonoBehaviour:
       - 
       - 
       - .5
-      - "\u9280\u9AEE_\u751F\u6C23.png"
+      - "\u767D\u6BDB\u751F\u6C23.png"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 2
       debugIndex: 2
       strings:
-      - "\u9280\u9AEE_\u958B\u5FC3"
+      - "\u9280\u9AEE\u958B\u5FC3"
       - "\u53EF\u6674"
       - "\u958B\u5FC3"
       - 
@@ -70,14 +70,14 @@ MonoBehaviour:
       - 
       - 
       - .5
-      - "\u9280\u9AEE_\u958B\u5FC3.png"
+      - "\u767D\u6BDB\u958B\u5FC3.png"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 3
       debugIndex: 3
       strings:
-      - "\u9ED1\u9AEE_\u751F\u6C23"
+      - "\u9ED1\u9AEE\u751F\u6C23"
       - "\u71D5\u73CD"
       - "\u751F\u6C23"
       - 
@@ -85,14 +85,14 @@ MonoBehaviour:
       - 
       - 
       - .5
-      - "\u9ED1\u9AEE_\u751F\u6C23.png"
+      - "\u9ED1\u6BDB\u751F\u6C23.png"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 4
       debugIndex: 4
       strings:
-      - "\u9ED1\u9AEE_\u958B\u5FC3"
+      - "\u9ED1\u9AEE\u958B\u5FC3"
       - "\u71D5\u73CD"
       - "\u958B\u5FC3"
       - 
@@ -100,13 +100,13 @@ MonoBehaviour:
       - 
       - 
       - .5
-      - "\u9ED1\u9AEE_\u958B\u5FC3.png"
+      - "\u9ED1\u6BDB\u958B\u5FC3.png"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     name: Assets/BY/Scenarios/BY.xls:Character
     type: 1
-    textLength: 246
+    textLength: 238
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: f4dc48faac047444faaa1c59db51d450, type: 3}
   - rows:
@@ -205,9 +205,42 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - "\u4E2D\u9593"
+      - Character
+      - 0
+      - -80
+      - 200
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - "\u5DE6\u908A"
+      - Character
+      - -300
+      - -80
+      - 190
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - "\u53F3\u908A"
+      - Character
+      - 300
+      - -80
+      - 190
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/BY/Scenarios/BY.xls:Layer
     type: 1
-    textLength: 109
+    textLength: 168
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: f4dc48faac047444faaa1c59db51d450, type: 3}
   - rows:
