@@ -61,6 +61,8 @@ MonoBehaviour:
       - 
       - 
       - "\u71D5\u73CD\u56DE\u5BB6\u4E86\u55CE"
+      - 
+      - "\u71D5\u73CD\u56DE\u5BB6\u4E86\u55CE"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -74,6 +76,8 @@ MonoBehaviour:
       - 
       - 
       - 
+      - 
+      - "\u71D5\u73CD\u6B20\u6211\u7684\u4E09\u767E\u842C\u751A\u9EBC\u6642\u5019\u9084"
       - 
       - "\u71D5\u73CD\u6B20\u6211\u7684\u4E09\u767E\u842C\u751A\u9EBC\u6642\u5019\u9084"
       isEmpty: 0
@@ -108,6 +112,8 @@ MonoBehaviour:
       - 
       - 
       - "\u7B97\u4E86\u660E\u5929\u518D\u8AAA\u5427"
+      - 
+      - "\u7B97\u4E86\u660E\u5929\u518D\u8AAA\u5427"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -120,7 +126,7 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/BY/Scenarios/BY.xls:Start
     type: 1
-    textLength: 179
+    textLength: 205
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: f4dc48faac047444faaa1c59db51d450, type: 3}
     entityIndexTbl: 
@@ -720,6 +726,8 @@ MonoBehaviour:
       - 
       - 
       - "\u71D5\u73CD\u56DE\u5BB6\u4E86\u55CE"
+      - 
+      - "\u71D5\u73CD\u56DE\u5BB6\u4E86\u55CE"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -733,6 +741,8 @@ MonoBehaviour:
       - 
       - 
       - 
+      - 
+      - "\u71D5\u73CD\u6B20\u6211\u7684\u4E09\u767E\u842C\u751A\u9EBC\u6642\u5019\u9084"
       - 
       - "\u71D5\u73CD\u6B20\u6211\u7684\u4E09\u767E\u842C\u751A\u9EBC\u6642\u5019\u9084"
       isEmpty: 0
@@ -767,6 +777,8 @@ MonoBehaviour:
       - 
       - 
       - "\u7B97\u4E86\u660E\u5929\u518D\u8AAA\u5427"
+      - 
+      - "\u7B97\u4E86\u660E\u5929\u518D\u8AAA\u5427"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -779,6 +791,6 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/BY/Scenarios/BY.xls:Start
     type: 1
-    textLength: 179
+    textLength: 205
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: f4dc48faac047444faaa1c59db51d450, type: 3}
