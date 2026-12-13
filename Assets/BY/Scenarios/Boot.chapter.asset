@@ -56,6 +56,15 @@ MonoBehaviour:
       - 
       - .5
       - "\u767D\u6BDB\u751F\u6C23.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u767D\u6BDB\u751F\u6C23\u982D"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -71,6 +80,15 @@ MonoBehaviour:
       - 
       - .5
       - "\u767D\u6BDB\u958B\u5FC3.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u767D\u6BDB\u958B\u5FC3\u982D"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -86,6 +104,15 @@ MonoBehaviour:
       - 
       - .5
       - "\u9ED1\u6BDB\u751F\u6C23.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u9ED1\u6BDB\u751F\u6C23\u982D"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -101,12 +128,21 @@ MonoBehaviour:
       - 
       - .5
       - "\u9ED1\u6BDB\u958B\u5FC3.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u9ED1\u6BDB\u958B\u5FC3\u982D"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     name: Assets/BY/Scenarios/BY.xls:Character
     type: 1
-    textLength: 238
+    textLength: 278
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: f4dc48faac047444faaa1c59db51d450, type: 3}
   - rows:
@@ -407,9 +443,19 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - "\u8056\u8A95\u5FEB\u6A02\u52DE\u502B\u65AF\u5148\u751F"
+      - "\u8056\u8A95\u5FEB\u6A02\u52DE\u502B\u65AF\u5148\u751F"
+      - Bgm
+      - "\u8056\u8A95\u5FEB\u6A02\u52DE\u502B\u65AF\u5148\u751F.mp3"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/BY/Scenarios/BY.xls:Sound
     type: 1
-    textLength: 37
+    textLength: 71
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: f4dc48faac047444faaa1c59db51d450, type: 3}
   - rows:
