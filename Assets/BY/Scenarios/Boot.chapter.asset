@@ -55,8 +55,8 @@ MonoBehaviour:
       - 
       - 
       - .5
-      - "\u767D\u6BDB\u751F\u6C23.png"
       - 
+      - "\u767D\u6BDB\u751F\u6C23.png"
       - 
       - 
       - 
@@ -79,8 +79,8 @@ MonoBehaviour:
       - 
       - 
       - .5
-      - "\u767D\u6BDB\u958B\u5FC3.png"
       - 
+      - "\u767D\u6BDB\u958B\u5FC3.png"
       - 
       - 
       - 
@@ -103,8 +103,8 @@ MonoBehaviour:
       - 
       - 
       - .5
-      - "\u9ED1\u6BDB\u751F\u6C23.png"
       - 
+      - "\u9ED1\u6BDB\u751F\u6C23.png"
       - 
       - 
       - 
@@ -127,8 +127,8 @@ MonoBehaviour:
       - 
       - 
       - .5
-      - "\u9ED1\u6BDB\u958B\u5FC3.png"
       - 
+      - "\u9ED1\u6BDB\u958B\u5FC3.png"
       - 
       - 
       - 
@@ -198,9 +198,39 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - "\u4FBF\u689D\u7D19"
+      - Sprite
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4FBF\u689D\u7D19"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 4
+      debugIndex: 4
+      strings:
+      - CG01
+      - Event
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "CG\u5716\u7247"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/BY/Scenarios/BY.xls:Texture
     type: 1
-    textLength: 146
+    textLength: 171
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: f4dc48faac047444faaa1c59db51d450, type: 3}
   - rows:
