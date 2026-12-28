@@ -304,6 +304,17 @@ MonoBehaviour:
     - rowIndex: 3
       debugIndex: 3
       strings:
+      - "\u71D5\u73CD\u5DE6\u908A"
+      - Character
+      - -300
+      - -10
+      - 190
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 4
+      debugIndex: 4
+      strings:
       - "\u53F3\u908A"
       - Character
       - 300
@@ -312,9 +323,20 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 5
+      debugIndex: 5
+      strings:
+      - "\u71D5\u73CD\u53F3\u908A"
+      - Character
+      - 300
+      - -30
+      - 190
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/BY/Scenarios/BY.xls:Layer
     type: 1
-    textLength: 168
+    textLength: 213
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: f4dc48faac047444faaa1c59db51d450, type: 3}
   - rows:
