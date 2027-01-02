@@ -140,9 +140,313 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 5
+      debugIndex: 5
+      strings:
+      - "\u9ED1\u6BDB\u7406\u76F4\u6C23\u58EF"
+      - "\u71D5\u73CD"
+      - "\u7406\u76F4\u6C23\u58EF"
+      - 
+      - 
+      - 
+      - 
+      - .5
+      - 
+      - "\u9ED1\u6BDB\u7406\u76F4\u6C23\u58EF.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u9ED1\u6BDB\u958B\u5FC3\u982D"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 6
+      debugIndex: 6
+      strings:
+      - "\u9ED1\u6BDB\u54C0\u568E"
+      - "\u71D5\u73CD"
+      - "\u54C0\u568E"
+      - 
+      - 
+      - 
+      - 
+      - .5
+      - 
+      - "\u9ED1\u6BDB\u54C0\u568E.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u9ED1\u6BDB\u958B\u5FC3\u982D"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 7
+      debugIndex: 7
+      strings:
+      - "\u9ED1\u6BDB\u7121\u8A00"
+      - "\u71D5\u73CD"
+      - "\u7121\u8A00"
+      - 
+      - 
+      - 
+      - 
+      - .5
+      - 
+      - "\u9ED1\u6BDB\u7121\u8A00.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u9ED1\u6BDB\u958B\u5FC3\u982D"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 8
+      debugIndex: 8
+      strings:
+      - "\u767D\u6BDB\u63F6\u63C4"
+      - "\u53EF\u6674"
+      - "\u63F6\u63C4"
+      - 
+      - 
+      - 
+      - 
+      - .5
+      - 
+      - "\u767D\u6BDB\u63F6\u63C4.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u767D\u6BDB\u958B\u5FC3\u982D"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 9
+      debugIndex: 9
+      strings:
+      - "\u767D\u6BDB\u9707\u9A5A"
+      - "\u53EF\u6674"
+      - "\u9707\u9A5A"
+      - 
+      - 
+      - 
+      - 
+      - .5
+      - 
+      - "\u767D\u6BDB\u9707\u9A5A.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u767D\u6BDB\u958B\u5FC3\u982D"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 10
+      debugIndex: 10
+      strings:
+      - "\u9ED1\u6BDB\u9707\u9A5A"
+      - "\u71D5\u73CD"
+      - "\u9707\u9A5A"
+      - 
+      - 
+      - 
+      - 
+      - .5
+      - 
+      - "\u9ED1\u6BDB\u9707\u9A5A.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u9ED1\u6BDB\u958B\u5FC3\u982D"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 11
+      debugIndex: 11
+      strings:
+      - "\u767D\u6BDB\u7121\u5948"
+      - "\u53EF\u6674"
+      - "\u7121\u5948"
+      - 
+      - 
+      - 
+      - 
+      - .5
+      - 
+      - "\u767D\u6BDB\u7121\u5948.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u767D\u6BDB\u958B\u5FC3\u982D"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 12
+      debugIndex: 12
+      strings:
+      - "\u767D\u6BDB\u9A5A\u8C54"
+      - "\u53EF\u6674"
+      - "\u9A5A\u8C54"
+      - 
+      - 
+      - 
+      - 
+      - .5
+      - 
+      - "\u767D\u6BDB\u9A5A\u8C54.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u767D\u6BDB\u958B\u5FC3\u982D"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 13
+      debugIndex: 13
+      strings:
+      - "\u9ED1\u6BDB\u9A5A\u8C54"
+      - "\u71D5\u73CD"
+      - "\u9A5A\u8C54"
+      - 
+      - 
+      - 
+      - 
+      - .5
+      - 
+      - "\u9ED1\u6BDB\u9A5A\u8C542.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u9ED1\u6BDB\u958B\u5FC3\u982D"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 14
+      debugIndex: 14
+      strings:
+      - "\u9ED1\u6BDB\u8CAA\u5403"
+      - "\u71D5\u73CD"
+      - "\u8CAA\u5403"
+      - 
+      - 
+      - 
+      - 
+      - .5
+      - 
+      - "\u9ED1\u6BDB\u9A5A\u8C54.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u9ED1\u6BDB\u958B\u5FC3\u982D"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 15
+      debugIndex: 15
+      strings:
+      - "\u6EAB\u67D4\u5E97\u54E1"
+      - "\u5E97\u54E1"
+      - "\u6EAB\u67D4"
+      - 
+      - 
+      - 
+      - 
+      - .5
+      - 
+      - "\u6EAB\u67D4\u5E97\u54E1.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 16
+      debugIndex: 16
+      strings:
+      - "\u767D\u6BDB\u61CA\u60F1"
+      - "\u53EF\u6674"
+      - "\u61CA\u60F1"
+      - 
+      - 
+      - 
+      - 
+      - .5
+      - 
+      - "\u767D\u6BDB\u61CA\u60F1.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u767D\u6BDB\u958B\u5FC3\u982D"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 17
+      debugIndex: 17
+      strings:
+      - "\u9ED1\u6BDB\u8CED\u6C23"
+      - "\u71D5\u73CD"
+      - "\u8CED\u6C23"
+      - 
+      - 
+      - 
+      - 
+      - .5
+      - 
+      - "\u9ED1\u6BDB\u8CED\u6C23.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u9ED1\u6BDB\u958B\u5FC3\u982D"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/BY/Scenarios/BY.xls:Character
     type: 1
-    textLength: 278
+    textLength: 639
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: f4dc48faac047444faaa1c59db51d450, type: 3}
   - rows:
@@ -228,9 +532,69 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 5
+      debugIndex: 5
+      strings:
+      - CG02
+      - Event
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5915\u967DCG"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 6
+      debugIndex: 6
+      strings:
+      - CG03
+      - Event
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u86CB\u7CD5CG"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 7
+      debugIndex: 7
+      strings:
+      - "\u5546\u5E97\u8857"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 1
+      - 
+      - "\u5546\u5E97\u8857.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 8
+      debugIndex: 8
+      strings:
+      - "\u5496\u5561\u9928"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 1
+      - 
+      - "\u5496\u5561\u9928.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/BY/Scenarios/BY.xls:Texture
     type: 1
-    textLength: 171
+    textLength: 223
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: f4dc48faac047444faaa1c59db51d450, type: 3}
   - rows:
@@ -285,7 +649,7 @@ MonoBehaviour:
       - "\u4E2D\u9593"
       - Character
       - 0
-      - -80
+      - -20
       - 200
       isEmpty: 0
       isCommentOut: 0
@@ -296,7 +660,7 @@ MonoBehaviour:
       - "\u5DE6\u908A"
       - Character
       - -300
-      - -80
+      - -20
       - 190
       isEmpty: 0
       isCommentOut: 0
@@ -307,7 +671,7 @@ MonoBehaviour:
       - "\u71D5\u73CD\u5DE6\u908A"
       - Character
       - -300
-      - -10
+      - -20
       - 190
       isEmpty: 0
       isCommentOut: 0
@@ -318,7 +682,7 @@ MonoBehaviour:
       - "\u53F3\u908A"
       - Character
       - 300
-      - -80
+      - -20
       - 190
       isEmpty: 0
       isCommentOut: 0
